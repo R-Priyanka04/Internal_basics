@@ -1,0 +1,10 @@
+artifact_location: file:///Users/priyanaidu/Internal_basics/MLOps_Lab_CIE/mlruns/744777560397415286/models/m-a161ee58fdd44dc89a1aff9cc1cc82b9/artifacts
+creation_timestamp: 1777866799074
+experiment_id: '744777560397415286'
+last_updated_timestamp: 1777866800723
+model_id: m-a161ee58fdd44dc89a1aff9cc1cc82b9
+model_type: null
+name: LinearRegression
+source_run_id: 7171b593261d4e96a46bc72b56454380
+status: 2
+status_message: null

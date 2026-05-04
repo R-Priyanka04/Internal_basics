@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/priyanaidu/Internal_basics/MLOps_Lab_CIE/mlruns/744777560397415286/f8a18fc78b974242b71099fbb35f2313/artifacts
+end_time: 1777866802087
+entry_point_name: ''
+experiment_id: '744777560397415286'
+lifecycle_stage: active
+run_id: f8a18fc78b974242b71099fbb35f2313
+run_name: gifted-mule-539
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866800726
+status: 3
+tags: []
+user_id: priyanaidu

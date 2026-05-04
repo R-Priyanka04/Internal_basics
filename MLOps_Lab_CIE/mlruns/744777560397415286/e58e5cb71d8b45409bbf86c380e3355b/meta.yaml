@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/priyanaidu/Internal_basics/MLOps_Lab_CIE/mlruns/744777560397415286/e58e5cb71d8b45409bbf86c380e3355b/artifacts
+end_time: 1777869398757
+entry_point_name: ''
+experiment_id: '744777560397415286'
+lifecycle_stage: active
+run_id: e58e5cb71d8b45409bbf86c380e3355b
+run_name: persistent-shoat-408
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777869398749
+status: 3
+tags: []
+user_id: priyanaidu

@@ -1,0 +1,12 @@
+{
+    "image_name": "pipelineiq-predictor",
+    "image_tag": "v1",
+    "base_image": "python:3.12-slim",
+    "test_input": {
+        "test_count": 370,
+        "artifact_size_mb": 336,
+        "parallel_jobs": 4,
+        "is_full_rebuild": 1
+    },
+    "prediction": 19.857263279207867
+}

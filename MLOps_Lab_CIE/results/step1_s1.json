@@ -1,0 +1,22 @@
+{
+    "experiment_name": "pipelineiq-build-time-min",
+    "models": [
+        {
+            "name": "LinearRegression",
+            "mae": 1.6875612124180208,
+            "rmse": 2.105396607645628,
+            "r2": 0.452198072083274,
+            "mape": 0.07241434849727843
+        },
+        {
+            "name": "Ridge",
+            "mae": 1.5216425747945472,
+            "rmse": 1.754282147415811,
+            "r2": 0.6196752344425125,
+            "mape": 0.06352182232468008
+        }
+    ],
+    "best_model": "Ridge",
+    "best_metric_name": "rmse",
+    "best_metric_value": 1.754282147415811
+}

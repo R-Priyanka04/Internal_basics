@@ -1,0 +1,14 @@
+artifact_uri: file:///Users/priyanaidu/Internal_basics/MLOps_Lab_CIE/mlruns/744777560397415286/7171b593261d4e96a46bc72b56454380/artifacts
+end_time: 1777866800725
+entry_point_name: ''
+experiment_id: '744777560397415286'
+lifecycle_stage: active
+run_id: 7171b593261d4e96a46bc72b56454380
+run_name: sassy-crane-885
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777866799055
+status: 3
+tags: []
+user_id: priyanaidu

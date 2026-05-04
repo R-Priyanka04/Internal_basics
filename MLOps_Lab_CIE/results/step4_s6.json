@@ -1,0 +1,7 @@
+{
+    "registered_model_name": "pipelineiq-build-time-min-predictor",
+    "version": 1,
+    "run_id": "e58e5cb71d8b45409bbf86c380e3355b",
+    "source_metric": "rmse",
+    "source_metric_value": 0.0
+}
